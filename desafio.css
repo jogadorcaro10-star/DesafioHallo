@@ -1,0 +1,40 @@
+h1 {
+    color: #e60e0e;
+    cursor: pointer;
+}
+
+h1:hover {
+    color: black;
+}
+
+.img-original,
+.img-hover {
+    position: absolute;
+    width: 500px;;
+    height: 450px;
+    transition: opacity 0.10s ease;
+    border-radius: 50px;
+    border-color: black;
+    box-shadow: #e60e0e;
+    border: 10px;
+}
+
+.img-original {
+    opacity: 1;
+    cursor: pointer;
+}
+
+.img-hover {
+    opacity: 0;
+    cursor: pointer;
+}
+
+.img-efeito:hover .img-original {
+    opacity: 1;
+    cursor: pointer;
+}
+
+.img-efeito:hover .img-hover {
+    opacity: 1;
+    cursor: pointer;
+}
